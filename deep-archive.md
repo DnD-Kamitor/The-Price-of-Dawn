@@ -351,7 +351,7 @@ If players encounter the Desperate and ask about ordinary members (who are these
 
 **When to use:** After players have met Orya (Session 3+) and seen her methodical, quietly skeptical personality. This document is the thing she doesn't say out loud, the hope she keeps making maps to preserve.
 
-**After the ritual:** If Ending A or C occurs, give the players an opportunity to tell Orya. The appropriate response is not celebration. It's the specific silence of someone who has been right to keep making maps.
+**After the ritual:** If Ending B or C occurs, give the players an opportunity to tell Orya. The appropriate response is not celebration. It's the specific silence of someone who has been right to keep making maps.
 
 </details>
 

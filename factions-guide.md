@@ -222,7 +222,7 @@ The public meetings show a movement that is larger and more emotionally urgent t
 
 **What they want:** More impossible children. Proof, repeatable, that love does not stop at the lines biology draws. They believe those lines are the world's fear given the appearance of law. They have been working to disprove this for decades.
 
-**Their connection to Varenhold:** Approximately twenty years ago, a circle within The Flowering helped a woman in this city conceive a child that biology said was not possible. They used alchemical and ritual methods developed over decades of practice. They were not cruel about it. They genuinely believed they were giving her something beautiful. The Crucible took the child before The Flowering could establish contact. They have been looking for that child since.
+**Their connection to Varenhold:** The Flowering tells itself that, fifty years ago, it helped a woman in this city conceive a child that biology said was not possible. That is their story. The truth (GM only) is that Corven's ritual did it: the energy surging through the Dawnborn that night made an impossible interspecies child real, and the Flowering arrived afterward to study what had happened. They were not cruel about it. They genuinely believe they were part of something beautiful. The Crucible took the child before The Flowering could establish contact. They have been looking for that child since.
 
 **What they don't say:** The experiments that did not succeed are still with them. They do not dispose of failed work. They keep it, tend it, study it. Some of what survived is alive in ways that make alive a complicated word. They believe all of this is love. The horror is that they are not pretending.
 
@@ -238,6 +238,8 @@ The public meetings show a movement that is larger and more emotionally urgent t
 **What they will not say to her, immediately:** The lower levels. The ones that didn't work. The ones that are still alive in wrong ways. The scale of what they intend to do with what she represents if she agrees to help them.
 
 **Their argument to her:** You exist because we refused to accept the world's rules. Help us make more people like you. The city completing the ritual or failing - this does not matter to us. You matter. Your existence matters. We want more of it.
+
+**What they actually need:** Ixa is the key to Corven's machine. With her, they believe they can run the ritual again and again, each surge another impossible child. If she gives herself into the machine to bring back the dawn, that door closes forever. That is why they move on her before the ritual, not after.
 
 **The problem with their argument:** It is not entirely wrong. This is what makes it dangerous.
 

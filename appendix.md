@@ -159,26 +159,29 @@
 
 *Key numbers for Session 5. Full mechanics in setting.md.*
 
-**The Inversion Pathway (Ending A):**
-- All 10 Dawnborn must be within the Ashring circle simultaneously
-- 6-second window for activation (1 combat round)
-- Requires willing cooperation from each - cannot be forced
-- Each Dawnborn extinguished; their Lux Anchor energy inverts the binding
+**The Core Law:** The dawn returns only when the ritual is completed and Ixa gives herself into Corven's machine (the Concordance Stone). See session5.md, The Ritual Moment.
 
-**Partial Ritual Effects:**
+**The Dawn Bird (Ending B):**
+- All 8 cubes seated in the Concordance Stone (FREEWILL order)
+- The ten Dawnborn at their stones; the activation word spoken from the dais
+- Ixa kneels in the warm hollow and places her hands on the aperture; her light goes into the machine
+- Sun returns the next morning. The Dawnborn live (an un-renewed Cormac does not). Ixa is gone.
+
+**Any other light (lantern, spell, Dawnborn anchors alone):** projects Corven's skeleton bird. It does not fly. The sky does not change.
+
+**Partial Ritual Effects (attempts without Ixa):**
 | Dawnborn Participating | Effect |
 |------------------------|--------|
-| 1-2 | Temporary brightening (days); no lasting effect |
-| 3-4 | Brightening (weeks); mild grey sickness improvement |
-| 5 (standard) | Measurable crop improvement; grey sickness slows |
-| 5 (surge-phase anchors: Sera/Tomas/Ysel/Lira/Petra) | Better improvement; grey sickness halts |
-| 10 (inversion path) | Sun returns; all 10 Dawnborn extinguished |
+| 1-4 | Temporary brightening (days to weeks); no lasting effect |
+| 5-10 | Skeleton bird; grey sickness eases briefly; sun does not return; givers may be lost (Ending A) |
 
 **Isolde's Transfer Method (Ending C):**
 - Extracts Lux Anchor energy into a resonant architectural structure
 - Requires the Cathedral of Auris (scale required)
-- Cathedral destroyed in process; sun returns; all 10 Dawnborn survive
+- Dawnborn freed and survive; Cathedral glows; **the sky does not change** (the kept dawn is in Ixa, not the Dawnborn)
 - 30% risk of catastrophic failure (energy release rather than transfer)
+
+**The Last Turn (Ending G risk):** if the Concordance was not broken, the Unmoved One tries to redirect Ixa's light into permanent night. One round, two successes needed.
 
 **Ritual Round Mechanic (if interrupted):**
 - Round 1 interrupt: Ritual pauses, can restart
@@ -210,9 +213,9 @@
 
 | Ending | Council | Dawnborn | Restorers | Desperate | Healers |
 |--------|---------|----------|-----------|-----------|---------|
-| **A** (full consent) | Vindicated; cautious celebration | Remembered; transformed into legacy | Grief + vindication | Split: relief + guilt | Rebuilding practice under sunlight |
-| **B** (partial) | Politically cautious; incomplete outcome | Living with the distinction between chosen and protected | Partial satisfaction; will press for more | Reduced pressure; not satisfied | Grey sickness improving; still working |
-| **C** (transfer) | Complicated by Cathedral loss | Alive; adjusting to ordinary life | Theological crisis; some see it as divine | Satisfied with outcome | Healer-researcher partnership with survivors |
+| **A** (without Ixa: no sun) | Politically cautious; incomplete outcome | Living with the distinction between chosen and protected | Partial satisfaction; will press for more | Reduced pressure; not satisfied | Grey sickness improving; still working |
+| **B** (Dawn Bird: sun returns, Ixa gone) | Vindicated; cautious celebration | Remembered; transformed into legacy | Grief + vindication | Split: relief + guilt | Rebuilding practice under sunlight |
+| **C** (transfer: Dawnborn freed, no sun) | Complicated by Cathedral loss | Alive; adjusting to ordinary life | Theological crisis; some see it as divine | Satisfied with outcome | Healer-researcher partnership with survivors |
 | **D** (no sun) | Diminished; survival politics only | Continued in their roles; no symbolic weight now | Ongoing; next generation takes over | Continued pressure; no resolution | Ongoing; grey sickness management continues |
 | **E** (forced) | Quietly ashamed; publicly claiming necessity | Survivors carry the moral weight of being chosen | Conflicted; some vindicated, some horrified | Split; some satisfied, some fled | Managing trauma alongside illness |
 | **F** (collapse) | Surviving; may not be the same Council | Still present; no ritual change | Reorganizing; leadership transition | Most active they've ever been | Essential services; city depends on them |
