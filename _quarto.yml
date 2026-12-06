@@ -9,12 +9,9 @@ project:
     - handouts-session2-thermal.pdf
     - ritual-notation-prop.pdf
     - elder-futhark-ref.pdf
-    - campaign-monsters-statblocks.pdf
-    - campaign-monsters-statblocks.html
     - d100-twilight-questions-print.html
     - d100-twilight-character-questions.pdf
     - d100-twilight-questions-1page.pdf
-    - print/
 
 book:
   title: "The Price of Dawn"
@@ -36,7 +33,6 @@ book:
         - print-100-questions.md
     - part: "The World"
       chapters:
-        - setting.md
         - npcs.md
         - trade.md
     - part: "Player's Companion"
@@ -50,34 +46,13 @@ book:
         - travel.md
         - tracker.md
         - session-recording.md
-    - part: "The Sessions"
+    - part: "Puzzles"
       chapters:
-        - master-plot.md
-        - session0-5.md
-        - print-props-session0-5.md
-        - session1.md
-        - print-props-session1.md
-        - session2.md
-        - print-props-session2.md
-        - session3.md
-        - print-props-session3.md
-        - session4.md
-        - print-props-session4.md
-        - the-last-cubes.md
-        - session5.md
-        - print-props-session5.md
         - star-wheel.md
-    - part: "GM Toolkit"
-      chapters:
-        - running-the-campaign.md
-        - scene-template.md
-        - session-template.md
-        - ai-tools.md
-        - gm-tools.md
-        - monsters-bestiary.md
-
 format:
   html:
+    filters:
+      - filters/strip-gm-only.lua
     theme: [cosmo, custom.scss]
     css: styles.css
     include-after-body:

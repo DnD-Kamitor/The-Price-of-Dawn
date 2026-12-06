@@ -34,3 +34,27 @@ ruvector.db
 *.rvf
 *.rvf.lock
 node_modules/
+
+# GM-only materiaal (gm-offline, 6 dec 2026): staat NIET in de publieke repo/build.
+# Privé kopie: ~/Nextcloud/Private/Price-of-Dawn-GM-private-copy-2026-12-06/
+/master-plot.md
+/plot-overview.md
+/session[0-9]*.md
+/session3-combat-reference.md
+/session3-review.md
+/session-4-5-miniatures-and-terrain.md
+/the-last-cubes.md
+/last-cubes-miniatures.md
+/miniatures-to-bring.md
+/print-props-session*.md
+/running-the-campaign.md
+/scene-template.md
+/session-template.md
+/ai-tools.md
+/gm-tools.md
+/monsters-bestiary.md
+/concordance-faction-guide.md
+/campaign-monsters-statblocks.*
+/print/
+/gm-private/
+/setting.md
