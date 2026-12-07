@@ -104,7 +104,7 @@ log "---"
 log "To access research-ready.nl AI services (CrewAI, LiteLLM, OpenWebUI etc.):"
 log "  You need the mTLS client cert from the main machine (fedora):"
 log "  scp chris@<fedora>:~/Desktop/fedora.p12 ~/Desktop/campaign-client.p12"
-log "  Password: REDACTED-MTLS-PASSWORD"
+log "  Password: see KeePass entry 'mTLS client certificate chris' (only the name; do not store it in this repo)"
 log "  Import into Firefox: Settings → Privacy → Certificates → Your Certificates → Import"
 log "  Import into Chrome/Brave: Settings → Privacy → Manage certificates → Import"
 

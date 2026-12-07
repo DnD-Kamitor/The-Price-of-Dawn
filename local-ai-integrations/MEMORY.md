@@ -18,7 +18,7 @@
 - **openedai-speech TTS**: `https://tts.research-ready.nl` - no auth required, mTLS not needed
   - Voices working: alloy, echo, shimmer, nova, onyx
   - Voice NOT working: fable (returns 44-byte error response, skip it)
-- **mTLS cert**: auto-extracted from `~/Desktop/fedora.p12` (password: `REDACTED-MTLS-PASSWORD`) to `/tmp/mtls_client.crt` + `/tmp/mtls_client.key`
+- **mTLS cert**: auto-extracted from `~/Desktop/fedora.p12` (password from env var `MTLS_P12_PASSWORD`; KeePass entry 'mTLS client certificate chris') to `/tmp/mtls_client.crt` + `/tmp/mtls_client.key`
 - **Graphiti**: `http://10.0.1.124:8000` - internal cluster only, unreachable from outside without SSH tunnel through `root@10.0.0.16`
 - **LiteLLM**: `https://litellm.research-ready.nl` - needs API key (`pod-fast`, `pod-quality` aliases requested)
 - **OpenWebUI**: `https://openwebui.research-ready.nl`, admin credentials unknown

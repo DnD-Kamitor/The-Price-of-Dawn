@@ -178,7 +178,11 @@ def ensure_mtls_cert():
     p12 = Path.home() / "Desktop" / "fedora.p12"
     if not p12.exists():
         return False
-    pwd = "REDACTED-MTLS-PASSWORD"
+    pwd = os.environ.get("MTLS_P12_PASSWORD")
+    if not pwd:
+        print("ERROR: env var MTLS_P12_PASSWORD is not set. Password is in KeePass entry "
+              "'mTLS client certificate chris'. Export it before running.", file=sys.stderr)
+        sys.exit(1)
     subprocess.run(["openssl", "pkcs12", "-in", str(p12), "-clcerts", "-nokeys",
                     "-out", MTLS_CERT, "-passin", f"pass:{pwd}"], capture_output=True)
     subprocess.run(["openssl", "pkcs12", "-in", str(p12), "-nocerts", "-nodes",
